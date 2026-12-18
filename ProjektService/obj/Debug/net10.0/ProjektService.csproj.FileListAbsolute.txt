@@ -1,0 +1,16 @@
+C:\Users\franc\source\repos\ProjektService\bin\Debug\net10.0\ProjektService.exe
+C:\Users\franc\source\repos\ProjektService\bin\Debug\net10.0\ProjektService.deps.json
+C:\Users\franc\source\repos\ProjektService\bin\Debug\net10.0\ProjektService.runtimeconfig.json
+C:\Users\franc\source\repos\ProjektService\bin\Debug\net10.0\ProjektService.runtimeconfig.dev.json
+C:\Users\franc\source\repos\ProjektService\bin\Debug\net10.0\ProjektService.dll
+C:\Users\franc\source\repos\ProjektService\bin\Debug\net10.0\ProjektService.pdb
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ProjektService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ProjektService.AssemblyInfoInputs.cache
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ProjektService.AssemblyInfo.cs
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ProjektService.csproj.CoreCompileInputs.cache
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ProjektService.dll
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\refint\ProjektService.dll
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ProjektService.pdb
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ProjektService.genruntimeconfig.cache
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ref\ProjektService.dll
+C:\Users\franc\source\repos\ProjektService\obj\Debug\net10.0\ProjektS.7DC06AF9.Up2Date
