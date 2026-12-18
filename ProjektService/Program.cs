@@ -43,10 +43,31 @@ namespace ProjektService
         static void CustomerApp()
         {
             Console.WriteLine("Welcome Customer!");
+            while (true){
             Console.WriteLine("1. Book a time");
             Console.WriteLine("2. Search for avaiable future times");
-            Console.WriteLine("3. End applilcation");
+            Console.WriteLine("3. return to customer area");
+            string choice = Console.ReadLine();
+
+            switch (choice)
+                {
+                    case "1":
+                     //BookATime();
+                         break;
+                    case "2":
+                    //SearchTime
+                    break;
+                         case "3":
+                         Console.WriteLine("Returning to customer area");
+                    return;
+                    default:
+                        Console.WriteLine("Please choose a different option!");
+                        break;
+                }
+            }
+
         }
+        
         static void MechanicApp()
         {
             Console.WriteLine("Welcome Mechanic!");
