@@ -13,7 +13,6 @@ public class Booking
     
     // Notes
     public string? Notes { get; set; }
-    
         
     /* Which bike */
     public required string Brand { get; set; }
@@ -31,4 +30,6 @@ public class Booking
         Finished,
         Cancelled
     }
+    
+    public ServiceStatus Status { get; set; }
 }
