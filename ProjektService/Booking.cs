@@ -15,7 +15,20 @@ public class Booking
     public string? Notes { get; set; }
     
         
-    /* Which bike, and is it electric? */
-    /* What should be done? */
+    /* Which bike */
+    public required string Brand { get; set; }
+    
+    /* Is it electric? */
+    public bool IsElectric { get; set; }
+
+    /* What service was selected? */
+    public int ServiceNumber { get; set; }
+
     /* Status */
+    public enum ServiceStatus
+    {
+        Booked,
+        Finished,
+        Cancelled
+    }
 }
